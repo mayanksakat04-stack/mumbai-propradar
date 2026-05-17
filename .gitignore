@@ -1,0 +1,16 @@
+# Ignore the local SQLite database
+mumbai_properties.db
+
+# Ignore Python virtual environments
+venv/
+__pycache__/
+
+# Ignore temporary JSON files
+*.json
+
+# Ignore VS Code settings
+.vscode/
+*.csv
+*.pkl
+config.py
+.env
